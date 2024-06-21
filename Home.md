@@ -1,8 +1,26 @@
 # VAPER: Viral Assembly from Probe-based EnRichment
-VAPER creates consensus-based assemblies from probe enrichment (a.k.a hybrid capture/enrichment) and shotgun metagenomic sequence data. One strength is it can handle samples containing multiple viral species and/or subtypes. When multiple viruses are present, VAPER will generate a consensus assembly for each, so long as an appropriate reference genome is supplied and the estimated genome fraction exceeds the minimum threshold (default: 50%). To ensure all relevant species are captured, VAPER supplies a summary of all viral sequences in the sample using [Sourmash](https://github.com/sourmash-bio/sourmash). 
+# VAPER: Viral Assembly from Probe-based EnRichment
+VAPER is a viral assembly pipeline. Key features include:
+-  Builds assemblies from probe enrichment (a.k.a hybrid capture/enrichment), shotgun metagenomic, and tiled-amplicon sequence data
+-  Automated reference selection (Detects what is in your sample)
+-  Can an generate multiple assemblies per sample (Useful for co-infections)
+-  Can utilize iVar or IRMA assemblers (IRMA modules built on the fly!)
+-  Reads associated with each assembly are exported for downstream use
+-  Provides a metagenomic summary of dominant viral taxa
 
-VAPER requires the following inputs:
-1. Paired-end Illumina reads.
-2. One or more reference assemblies for your species of interest.
-
-VAPER was designed to use references created by the [EPITOME](https://github.com/DOH-JDJ0303/epitome) pipeline, which attempts to condense the diversity of viral species into a set of discrete reference assemblies. That said, there is nothing keeping you from supplying VAPER with your own reference assemblies and/or adding references to the set created by EPTIOME.
+VAPER comes with comprehensive reference sets for the following viral species (created using [EPITOME](https://github.com/DOH-JDJ0303/epitome)):
+**Taxon**|**Segments**|**Input Sequences**|**Data Source**
+-----|-----|-----|-----
+Influenza A|1-8|78703 (per segment)|GISAID
+Influenza B|1-8|17401 (per segment)|GISAID
+Measles morbillivirus|wg|890|NCBI
+Mumps orthorubulavirus|wg|1343|NCBI
+Lyssavirus rabies|wg|2607|NCBI
+Norovirus|wg|1662|NCBI
+Respiratory Syncytial Virus|wg|15273|GISAID
+West Nile virus|wg|1993|NCBI
+Enterovirus D68|wg|590|NCBI
+Hepacivirus|wg|1245|NCBI
+Hepatovirus|wg|131|NCBI
+Monkeypox virus|wg|2129|NCBI
+Severe acute respiratory syndrome coronavirus|wg|2000 (random)|NCBI
