@@ -1,5 +1,4 @@
 # VAPER: Viral Assembly from Probe-based EnRichment
-# VAPER: Viral Assembly from Probe-based EnRichment
 VAPER is a viral assembly pipeline. Key features include:
 -  Builds assemblies from probe enrichment (a.k.a hybrid capture/enrichment), shotgun metagenomic, and tiled-amplicon sequence data
 -  Automated reference selection (Detects what is in your sample)
