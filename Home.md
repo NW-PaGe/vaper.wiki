@@ -1,1 +1,1 @@
-The VAPER documentation has moved! [Check out the new page](https://doh-jdj0303.github.io/vaper-docs/)
+# The VAPER documentation has moved. Check out the [new page](https://doh-jdj0303.github.io/vaper-docs/)!
